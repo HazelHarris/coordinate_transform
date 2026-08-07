@@ -1,4 +1,8 @@
-coordinate_transform package for 2026 PNT lab3
-this package is to convert WGS84 coordinates into TWD97 coordinates
+**coordinate_transform** package for 114-1 Positioning Navigation and Timing Technologies Theory and Application Lab Course lab3
 
-from NCKU POINT Lab
+
+**Author**: Chin-Chia, Hsu, POINT Lab, Geomatics NCKU, Taiwan
+
+**Email**: chinchia120@geomatics.ncku.edu.tw
+
+**Update**: 2025/12/22
